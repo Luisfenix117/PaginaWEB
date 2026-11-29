@@ -31,7 +31,7 @@
           "isMythic": false
         },
         "stats": {
-          "sourceVersion": 2
+          "sourceVersion": 0
         },
         "gamePass": {
           "isGamePass": true
@@ -68,7 +68,7 @@
         "isBundle": false,
         "achievement": {
           "currentAchievements": 0,
-          "totalAchievements": 50,
+          "totalAchievements": 0,
           "currentGamerscore": 0,
           "totalGamerscore": 1000,
           "progressPercentage": 0,
@@ -78,7 +78,7 @@
           "isMythic": false
         },
         "stats": {
-          "sourceVersion": 1
+          "sourceVersion": 0
         },
         "gamePass": {
           "isGamePass": false
@@ -125,7 +125,7 @@
           "isMythic": false
         },
         "stats": {
-          "sourceVersion": 1
+          "sourceVersion": 0
         },
         "gamePass": {
           "isGamePass": true

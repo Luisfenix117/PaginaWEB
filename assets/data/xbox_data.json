@@ -3,6 +3,53 @@
     "xuid": "2533274897489393",
     "titles": [
       {
+        "titleId": "1936835421",
+        "pfn": "RawFury.DeepDishDungeon_9s0pnehqffj7t",
+        "bingId": null,
+        "serviceConfigId": "00000000-0000-0000-0000-00007371c35d",
+        "windowsPhoneProductId": null,
+        "name": "Deep Dish Dungeon",
+        "type": "Game",
+        "devices": [
+          "PC",
+          "XboxSeries"
+        ],
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.2438.14326063685133853.939b1741-3671-493b-b12d-2c262722c883.4d206868-7b2a-4a85-aab9-129aeb46bc04",
+        "mediaItemType": "Application",
+        "modernTitleId": "1936835421",
+        "isBundle": false,
+        "achievement": {
+          "currentAchievements": 11,
+          "totalAchievements": 0,
+          "currentGamerscore": 440,
+          "totalGamerscore": 1000,
+          "progressPercentage": 44,
+          "sourceVersion": 2,
+          "baseGameCount": 1,
+          "baseGameCompleted": 0,
+          "isMythic": false
+        },
+        "stats": {
+          "sourceVersion": 1
+        },
+        "gamePass": {
+          "isGamePass": true
+        },
+        "images": null,
+        "titleHistory": {
+          "lastTimePlayed": "2026-12-09T03:08:03.0650682Z",
+          "visible": true,
+          "canHide": true
+        },
+        "titleRecord": null,
+        "detail": null,
+        "friendsWhoPlayed": null,
+        "alternateTitleIds": null,
+        "contentBoards": null,
+        "xboxLiveTier": "Full",
+        "isStreamable": true
+      },
+      {
         "titleId": "1877036175",
         "pfn": null,
         "bingId": null,
@@ -94,50 +141,6 @@
         "contentBoards": null,
         "xboxLiveTier": "Full",
         "isStreamable": true
-      },
-      {
-        "titleId": "1703145945",
-        "pfn": null,
-        "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-00006583f1d9",
-        "windowsPhoneProductId": null,
-        "name": "Picayune Dreams",
-        "type": "Game",
-        "devices": [
-          "Win32"
-        ],
-        "displayImage": "",
-        "mediaItemType": "Application",
-        "modernTitleId": null,
-        "isBundle": false,
-        "achievement": {
-          "currentAchievements": 0,
-          "totalAchievements": 0,
-          "currentGamerscore": 0,
-          "totalGamerscore": 0,
-          "progressPercentage": 0,
-          "sourceVersion": 0,
-          "baseGameCount": 0,
-          "baseGameCompleted": 0,
-          "isMythic": false
-        },
-        "stats": {
-          "sourceVersion": 0
-        },
-        "gamePass": {
-          "isGamePass": false
-        },
-        "images": null,
-        "titleHistory": {
-          "lastTimePlayed": "2026-12-07T07:02:13.1471513Z",
-          "visible": true,
-          "canHide": true
-        },
-        "titleRecord": null,
-        "detail": null,
-        "friendsWhoPlayed": null,
-        "alternateTitleIds": null,
-        "contentBoards": null
       }
     ]
   },

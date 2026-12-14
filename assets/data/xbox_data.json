@@ -3,6 +3,52 @@
     "xuid": "2533274897489393",
     "titles": [
       {
+        "titleId": "1921177861",
+        "pfn": "Bungie.Marathonbasegame_8xb1a0vv8ay84",
+        "bingId": null,
+        "serviceConfigId": "00000000-0000-0000-0000-00007282d905",
+        "windowsPhoneProductId": null,
+        "name": "Marathon",
+        "type": "Game",
+        "devices": [
+          "XboxSeries"
+        ],
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.17916.14127061896385485.5266b508-7ea5-41e0-9aa5-20f26ab2578e.eada85b0-974d-4830-880a-a7b319d8da33",
+        "mediaItemType": "Application",
+        "modernTitleId": "1921177861",
+        "isBundle": false,
+        "achievement": {
+          "currentAchievements": 1,
+          "totalAchievements": 0,
+          "currentGamerscore": 40,
+          "totalGamerscore": 1000,
+          "progressPercentage": 4,
+          "sourceVersion": 2,
+          "baseGameCount": 1,
+          "baseGameCompleted": 0,
+          "isMythic": false
+        },
+        "stats": {
+          "sourceVersion": 2
+        },
+        "gamePass": {
+          "isGamePass": false
+        },
+        "images": null,
+        "titleHistory": {
+          "lastTimePlayed": "2026-12-13T03:39:10.5561506Z",
+          "visible": true,
+          "canHide": true
+        },
+        "titleRecord": null,
+        "detail": null,
+        "friendsWhoPlayed": null,
+        "alternateTitleIds": null,
+        "contentBoards": null,
+        "xboxLiveTier": "Full",
+        "isStreamable": true
+      },
+      {
         "titleId": "267695549",
         "pfn": "436609B6.FortniteClient_9ncxwbgmmv7m8",
         "bingId": null,
@@ -86,53 +132,6 @@
         "images": null,
         "titleHistory": {
           "lastTimePlayed": "2026-12-10T16:22:08.3645101Z",
-          "visible": true,
-          "canHide": true
-        },
-        "titleRecord": null,
-        "detail": null,
-        "friendsWhoPlayed": null,
-        "alternateTitleIds": null,
-        "contentBoards": null,
-        "xboxLiveTier": "Full",
-        "isStreamable": true
-      },
-      {
-        "titleId": "1728022534",
-        "pfn": "ElectronicArtsMobile.PVZReloaded_q5ha1ztykcgvj",
-        "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-000066ff8806",
-        "windowsPhoneProductId": null,
-        "name": "Plants vs. Zombies™: Replanted",
-        "type": "Game",
-        "devices": [
-          "XboxOne",
-          "XboxSeries"
-        ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.55682.14249493036313298.22c0dae5-4fa6-41f8-a5bd-bfdfcb3e98a0.ebf432b1-68de-40d9-81b1-3ad79b49cc82",
-        "mediaItemType": "Application",
-        "modernTitleId": "1728022534",
-        "isBundle": false,
-        "achievement": {
-          "currentAchievements": 3,
-          "totalAchievements": 0,
-          "currentGamerscore": 60,
-          "totalGamerscore": 1000,
-          "progressPercentage": 6,
-          "sourceVersion": 2,
-          "baseGameCount": 1,
-          "baseGameCompleted": 0,
-          "isMythic": false
-        },
-        "stats": {
-          "sourceVersion": 1
-        },
-        "gamePass": {
-          "isGamePass": false
-        },
-        "images": null,
-        "titleHistory": {
-          "lastTimePlayed": "2026-12-10T16:21:00.3840424Z",
           "visible": true,
           "canHide": true
         },

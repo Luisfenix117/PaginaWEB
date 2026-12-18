@@ -3,27 +3,27 @@
     "xuid": "2533274897489393",
     "titles": [
       {
-        "titleId": "1995603548",
-        "pfn": "LandfallPublishing.PEAK_xh6ds9terj0x8",
+        "titleId": "2118292977",
+        "pfn": "Embark.arc-raiders_kd876xf6dde24",
         "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-000076f27e5c",
+        "serviceConfigId": "00000000-0000-0000-0000-00007e4295f1",
         "windowsPhoneProductId": null,
-        "name": "PEAK",
+        "name": "ARC Raiders",
         "type": "Game",
         "devices": [
           "PC",
           "XboxSeries"
         ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.10088.13690576805036811.a692716b-bccb-4296-95be-ce651e257db8.8c9b6026-9398-4319-88f4-2c414ecf2347",
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.11356.13550041517005289.7f3b0841-0084-4cae-88f4-8996d95d574f.af6c64fc-7b65-4854-9905-62154850f4ce",
         "mediaItemType": "Application",
-        "modernTitleId": "1995603548",
+        "modernTitleId": "2118292977",
         "isBundle": false,
         "achievement": {
-          "currentAchievements": 25,
+          "currentAchievements": 46,
           "totalAchievements": 0,
-          "currentGamerscore": 385,
+          "currentGamerscore": 950,
           "totalGamerscore": 1000,
-          "progressPercentage": 38,
+          "progressPercentage": 95,
           "sourceVersion": 2,
           "baseGameCount": 1,
           "baseGameCompleted": 0,
@@ -33,11 +33,11 @@
           "sourceVersion": 2
         },
         "gamePass": {
-          "isGamePass": false
+          "isGamePass": true
         },
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-17T18:57:36.4477386Z",
+          "lastTimePlayed": "2026-12-18T14:52:50.9419935Z",
           "visible": true,
           "canHide": true
         },
@@ -84,7 +84,7 @@
         },
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-17T18:48:06.9495294Z",
+          "lastTimePlayed": "2026-12-18T05:27:16.4808541Z",
           "visible": true,
           "canHide": true
         },
@@ -97,27 +97,27 @@
         "isStreamable": true
       },
       {
-        "titleId": "2118292977",
-        "pfn": "Embark.arc-raiders_kd876xf6dde24",
+        "titleId": "1995603548",
+        "pfn": "LandfallPublishing.PEAK_xh6ds9terj0x8",
         "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-00007e4295f1",
+        "serviceConfigId": "00000000-0000-0000-0000-000076f27e5c",
         "windowsPhoneProductId": null,
-        "name": "ARC Raiders",
+        "name": "PEAK",
         "type": "Game",
         "devices": [
           "PC",
           "XboxSeries"
         ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.11356.13550041517005289.7f3b0841-0084-4cae-88f4-8996d95d574f.af6c64fc-7b65-4854-9905-62154850f4ce",
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.10088.13690576805036811.a692716b-bccb-4296-95be-ce651e257db8.8c9b6026-9398-4319-88f4-2c414ecf2347",
         "mediaItemType": "Application",
-        "modernTitleId": "2118292977",
+        "modernTitleId": "1995603548",
         "isBundle": false,
         "achievement": {
-          "currentAchievements": 46,
+          "currentAchievements": 25,
           "totalAchievements": 0,
-          "currentGamerscore": 950,
+          "currentGamerscore": 385,
           "totalGamerscore": 1000,
-          "progressPercentage": 95,
+          "progressPercentage": 38,
           "sourceVersion": 2,
           "baseGameCount": 1,
           "baseGameCompleted": 0,
@@ -127,11 +127,11 @@
           "sourceVersion": 2
         },
         "gamePass": {
-          "isGamePass": true
+          "isGamePass": false
         },
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-17T18:29:22.9994378Z",
+          "lastTimePlayed": "2026-12-17T18:57:36.4477386Z",
           "visible": true,
           "canHide": true
         },

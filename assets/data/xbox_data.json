@@ -3,6 +3,100 @@
     "xuid": "2533274897489393",
     "titles": [
       {
+        "titleId": "1995603548",
+        "pfn": "LandfallPublishing.PEAK_xh6ds9terj0x8",
+        "bingId": null,
+        "serviceConfigId": "00000000-0000-0000-0000-000076f27e5c",
+        "windowsPhoneProductId": null,
+        "name": "PEAK",
+        "type": "Game",
+        "devices": [
+          "PC",
+          "XboxSeries"
+        ],
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.10088.13690576805036811.a692716b-bccb-4296-95be-ce651e257db8.8c9b6026-9398-4319-88f4-2c414ecf2347",
+        "mediaItemType": "Application",
+        "modernTitleId": "1995603548",
+        "isBundle": false,
+        "achievement": {
+          "currentAchievements": 25,
+          "totalAchievements": 0,
+          "currentGamerscore": 385,
+          "totalGamerscore": 1000,
+          "progressPercentage": 38,
+          "sourceVersion": 2,
+          "baseGameCount": 1,
+          "baseGameCompleted": 0,
+          "isMythic": false
+        },
+        "stats": {
+          "sourceVersion": 2
+        },
+        "gamePass": {
+          "isGamePass": false
+        },
+        "images": null,
+        "titleHistory": {
+          "lastTimePlayed": "2026-12-17T18:57:36.4477386Z",
+          "visible": true,
+          "canHide": true
+        },
+        "titleRecord": null,
+        "detail": null,
+        "friendsWhoPlayed": null,
+        "alternateTitleIds": null,
+        "contentBoards": null,
+        "xboxLiveTier": "Full",
+        "isStreamable": true
+      },
+      {
+        "titleId": "1634088961",
+        "pfn": "15140GreenManGaming.NoMoreRoomInHell2_82x1bmjckbb2j",
+        "bingId": null,
+        "serviceConfigId": "00000000-0000-0000-0000-000061663801",
+        "windowsPhoneProductId": null,
+        "name": "No More Room in Hell 2",
+        "type": "Game",
+        "devices": [
+          "PC",
+          "XboxSeries"
+        ],
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.33783.14213687083064799.8ae5df44-07c8-4118-88c1-1ddb736d5d1c.f4c2d831-9773-46de-bd95-ef1d691b9050",
+        "mediaItemType": "Application",
+        "modernTitleId": "1634088961",
+        "isBundle": false,
+        "achievement": {
+          "currentAchievements": 32,
+          "totalAchievements": 0,
+          "currentGamerscore": 820,
+          "totalGamerscore": 1000,
+          "progressPercentage": 82,
+          "sourceVersion": 2,
+          "baseGameCount": 1,
+          "baseGameCompleted": 0,
+          "isMythic": false
+        },
+        "stats": {
+          "sourceVersion": 3
+        },
+        "gamePass": {
+          "isGamePass": false
+        },
+        "images": null,
+        "titleHistory": {
+          "lastTimePlayed": "2026-12-17T18:48:06.9495294Z",
+          "visible": true,
+          "canHide": true
+        },
+        "titleRecord": null,
+        "detail": null,
+        "friendsWhoPlayed": null,
+        "alternateTitleIds": null,
+        "contentBoards": null,
+        "xboxLiveTier": "Full",
+        "isStreamable": true
+      },
+      {
         "titleId": "2118292977",
         "pfn": "Embark.arc-raiders_kd876xf6dde24",
         "bingId": null,
@@ -37,7 +131,7 @@
         },
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-17T17:22:23.5061205Z",
+          "lastTimePlayed": "2026-12-17T18:29:22.9994378Z",
           "visible": true,
           "canHide": true
         },
@@ -48,98 +142,6 @@
         "contentBoards": null,
         "xboxLiveTier": "Full",
         "isStreamable": true
-      },
-      {
-        "titleId": "1995603548",
-        "pfn": "LandfallPublishing.PEAK_xh6ds9terj0x8",
-        "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-000076f27e5c",
-        "windowsPhoneProductId": null,
-        "name": "PEAK",
-        "type": "Game",
-        "devices": [
-          "PC",
-          "XboxSeries"
-        ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.10088.13690576805036811.a692716b-bccb-4296-95be-ce651e257db8.8c9b6026-9398-4319-88f4-2c414ecf2347",
-        "mediaItemType": "Application",
-        "modernTitleId": "1995603548",
-        "isBundle": false,
-        "achievement": {
-          "currentAchievements": 17,
-          "totalAchievements": 0,
-          "currentGamerscore": 240,
-          "totalGamerscore": 1000,
-          "progressPercentage": 24,
-          "sourceVersion": 2,
-          "baseGameCount": 1,
-          "baseGameCompleted": 0,
-          "isMythic": false
-        },
-        "stats": {
-          "sourceVersion": 2
-        },
-        "gamePass": {
-          "isGamePass": false
-        },
-        "images": null,
-        "titleHistory": {
-          "lastTimePlayed": "2026-12-17T05:55:15.4484569Z",
-          "visible": true,
-          "canHide": true
-        },
-        "titleRecord": null,
-        "detail": null,
-        "friendsWhoPlayed": null,
-        "alternateTitleIds": null,
-        "contentBoards": null,
-        "xboxLiveTier": "Full",
-        "isStreamable": true
-      },
-      {
-        "titleId": "1902591469",
-        "pfn": "DeepSilver.OutwardDefinitiveEdition_hmv7qcest37me",
-        "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-000071673ded",
-        "windowsPhoneProductId": null,
-        "name": "Outward: Definitive Edition",
-        "type": "Game",
-        "devices": [
-          "XboxSeries"
-        ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.46494.13977573392066131.36d2195e-d570-4a73-8ab0-644157e732d3.dfa2b3a0-d4c8-4bba-867e-f7b0f5897003",
-        "mediaItemType": "Application",
-        "modernTitleId": "1902591469",
-        "isBundle": false,
-        "achievement": {
-          "currentAchievements": 0,
-          "totalAchievements": 42,
-          "currentGamerscore": 0,
-          "totalGamerscore": 1000,
-          "progressPercentage": 0,
-          "sourceVersion": 2,
-          "baseGameCount": 1,
-          "baseGameCompleted": 0,
-          "isMythic": false
-        },
-        "stats": {
-          "sourceVersion": 1
-        },
-        "gamePass": {
-          "isGamePass": false
-        },
-        "images": null,
-        "titleHistory": {
-          "lastTimePlayed": "2026-12-17T05:47:14.3837168Z",
-          "visible": true,
-          "canHide": true
-        },
-        "titleRecord": null,
-        "detail": null,
-        "friendsWhoPlayed": null,
-        "alternateTitleIds": null,
-        "contentBoards": null,
-        "xboxLiveTier": "Full"
       }
     ]
   },

@@ -3,41 +3,41 @@
     "xuid": "2533274897489393",
     "titles": [
       {
-        "titleId": "2118292977",
-        "pfn": "Embark.arc-raiders_kd876xf6dde24",
+        "titleId": "2119021593",
+        "pfn": "UnknownWorldsEntertainmen.Subnautica2_bh1f6rvenfkm2",
         "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-00007e4295f1",
+        "serviceConfigId": "00000000-0000-0000-0000-00007e4db419",
         "windowsPhoneProductId": null,
-        "name": "ARC Raiders",
+        "name": "Subnautica 2 (Game Preview)",
         "type": "Game",
         "devices": [
           "PC",
           "XboxSeries"
         ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.11356.13550041517005289.7f3b0841-0084-4cae-88f4-8996d95d574f.af6c64fc-7b65-4854-9905-62154850f4ce",
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.24729.14278055120361213.05cde7c1-588b-4c61-b9b1-c8bb00f314a2.b4373075-30c3-46a4-8528-126d15cbc3bb",
         "mediaItemType": "Application",
-        "modernTitleId": "2118292977",
+        "modernTitleId": "2119021593",
         "isBundle": false,
         "achievement": {
-          "currentAchievements": 46,
+          "currentAchievements": 0,
           "totalAchievements": 0,
-          "currentGamerscore": 950,
-          "totalGamerscore": 1000,
-          "progressPercentage": 95,
+          "currentGamerscore": 0,
+          "totalGamerscore": 0,
+          "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 1,
+          "baseGameCount": 0,
           "baseGameCompleted": 0,
           "isMythic": false
         },
         "stats": {
-          "sourceVersion": 2
+          "sourceVersion": 1
         },
         "gamePass": {
           "isGamePass": true
         },
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-18T14:52:50.9419935Z",
+          "lastTimePlayed": "2026-12-19T16:02:35.256779Z",
           "visible": true,
           "canHide": true
         },
@@ -50,27 +50,27 @@
         "isStreamable": true
       },
       {
-        "titleId": "1634088961",
-        "pfn": "15140GreenManGaming.NoMoreRoomInHell2_82x1bmjckbb2j",
+        "titleId": "1734582052",
+        "pfn": "GSCGameWorld.S.T.A.L.K.E.R.ShadowofChornobyl_6fr1t1rwfarwt",
         "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-000061663801",
+        "serviceConfigId": "00000000-0000-0000-0000-000067639f24",
         "windowsPhoneProductId": null,
-        "name": "No More Room in Hell 2",
+        "name": "S.T.A.L.K.E.R.: Shadow of Chornobyl - Enhanced Edition",
         "type": "Game",
         "devices": [
-          "PC",
+          "XboxOne",
           "XboxSeries"
         ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.33783.14213687083064799.8ae5df44-07c8-4118-88c1-1ddb736d5d1c.f4c2d831-9773-46de-bd95-ef1d691b9050",
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.48063.13540387630933831.3d16bbc1-ffcb-4c73-b1f0-1401c91ed3a3.81fbcca4-4b08-407c-8182-ff284dfcde6b",
         "mediaItemType": "Application",
-        "modernTitleId": "1634088961",
+        "modernTitleId": "1734582052",
         "isBundle": false,
         "achievement": {
-          "currentAchievements": 32,
+          "currentAchievements": 4,
           "totalAchievements": 0,
-          "currentGamerscore": 820,
+          "currentGamerscore": 75,
           "totalGamerscore": 1000,
-          "progressPercentage": 82,
+          "progressPercentage": 7,
           "sourceVersion": 2,
           "baseGameCount": 1,
           "baseGameCompleted": 0,
@@ -84,7 +84,7 @@
         },
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-18T05:27:16.4808541Z",
+          "lastTimePlayed": "2026-12-19T07:58:35.6587669Z",
           "visible": true,
           "canHide": true
         },
@@ -93,45 +93,43 @@
         "friendsWhoPlayed": null,
         "alternateTitleIds": null,
         "contentBoards": null,
-        "xboxLiveTier": "Full",
-        "isStreamable": true
+        "xboxLiveTier": "Full"
       },
       {
-        "titleId": "1995603548",
-        "pfn": "LandfallPublishing.PEAK_xh6ds9terj0x8",
+        "titleId": "1775314772",
+        "pfn": null,
         "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-000076f27e5c",
+        "serviceConfigId": "00000000-0000-0000-0000-000069d12754",
         "windowsPhoneProductId": null,
-        "name": "PEAK",
+        "name": "Goddess of Victory: Nikke",
         "type": "Game",
         "devices": [
-          "PC",
-          "XboxSeries"
+          "Win32"
         ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.10088.13690576805036811.a692716b-bccb-4296-95be-ce651e257db8.8c9b6026-9398-4319-88f4-2c414ecf2347",
+        "displayImage": "",
         "mediaItemType": "Application",
-        "modernTitleId": "1995603548",
+        "modernTitleId": null,
         "isBundle": false,
         "achievement": {
-          "currentAchievements": 25,
+          "currentAchievements": 0,
           "totalAchievements": 0,
-          "currentGamerscore": 385,
-          "totalGamerscore": 1000,
-          "progressPercentage": 38,
-          "sourceVersion": 2,
-          "baseGameCount": 1,
+          "currentGamerscore": 0,
+          "totalGamerscore": 0,
+          "progressPercentage": 0,
+          "sourceVersion": 0,
+          "baseGameCount": 0,
           "baseGameCompleted": 0,
           "isMythic": false
         },
         "stats": {
-          "sourceVersion": 2
+          "sourceVersion": 0
         },
         "gamePass": {
           "isGamePass": false
         },
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-17T18:57:36.4477386Z",
+          "lastTimePlayed": "2026-12-19T06:56:31.0681839Z",
           "visible": true,
           "canHide": true
         },
@@ -139,9 +137,7 @@
         "detail": null,
         "friendsWhoPlayed": null,
         "alternateTitleIds": null,
-        "contentBoards": null,
-        "xboxLiveTier": "Full",
-        "isStreamable": true
+        "contentBoards": null
       }
     ]
   },

@@ -3,6 +3,51 @@
     "xuid": "2533274897489393",
     "titles": [
       {
+        "titleId": "1877036175",
+        "pfn": null,
+        "bingId": null,
+        "serviceConfigId": "00000000-0000-0000-0000-00006fe14c8f",
+        "windowsPhoneProductId": null,
+        "name": "ROBLOX",
+        "type": "Game",
+        "devices": [
+          "Win32"
+        ],
+        "displayImage": "https://images-eds-ssl.xboxlive.com/image?url=z951ykn43p4FqWbbFvR2Ec.8vbDhj8G2Xe7JngaTToBAInhxUS6pI0HjtmvshPyK5e80DRl1hAf0L0fVg3cEgb7Jx5pii0lTS3YSRaruWTt4wnMBXYOR5arr.F70HqKIR5bbIA1p1iqBqDi_mQYmFQ--",
+        "mediaItemType": "Application",
+        "modernTitleId": null,
+        "isBundle": false,
+        "achievement": {
+          "currentAchievements": 0,
+          "totalAchievements": 0,
+          "currentGamerscore": 0,
+          "totalGamerscore": 0,
+          "progressPercentage": 0,
+          "sourceVersion": 0,
+          "baseGameCount": 0,
+          "baseGameCompleted": 0,
+          "isMythic": false
+        },
+        "stats": {
+          "sourceVersion": 0
+        },
+        "gamePass": {
+          "isGamePass": false
+        },
+        "images": null,
+        "titleHistory": {
+          "lastTimePlayed": "2026-12-20T06:30:10.5200935Z",
+          "visible": true,
+          "canHide": true
+        },
+        "titleRecord": null,
+        "detail": null,
+        "friendsWhoPlayed": null,
+        "alternateTitleIds": null,
+        "contentBoards": null,
+        "xboxLiveTier": "None"
+      },
+      {
         "titleId": "342226876",
         "pfn": "ROBLOXCorporation.5ad2cfcf-5dbe-4535-9006-55fda781_55nm5eh3cm0pr",
         "bingId": "c79323fd-00f8-462a-a97a-39a0eb61791e",
@@ -94,52 +139,6 @@
         "contentBoards": null,
         "xboxLiveTier": "Full",
         "isStreamable": true
-      },
-      {
-        "titleId": "1734582052",
-        "pfn": "GSCGameWorld.S.T.A.L.K.E.R.ShadowofChornobyl_6fr1t1rwfarwt",
-        "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-000067639f24",
-        "windowsPhoneProductId": null,
-        "name": "S.T.A.L.K.E.R.: Shadow of Chornobyl - Enhanced Edition",
-        "type": "Game",
-        "devices": [
-          "XboxOne",
-          "XboxSeries"
-        ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.48063.13540387630933831.3d16bbc1-ffcb-4c73-b1f0-1401c91ed3a3.81fbcca4-4b08-407c-8182-ff284dfcde6b",
-        "mediaItemType": "Application",
-        "modernTitleId": "1734582052",
-        "isBundle": false,
-        "achievement": {
-          "currentAchievements": 4,
-          "totalAchievements": 0,
-          "currentGamerscore": 75,
-          "totalGamerscore": 1000,
-          "progressPercentage": 7,
-          "sourceVersion": 2,
-          "baseGameCount": 1,
-          "baseGameCompleted": 0,
-          "isMythic": false
-        },
-        "stats": {
-          "sourceVersion": 3
-        },
-        "gamePass": {
-          "isGamePass": false
-        },
-        "images": null,
-        "titleHistory": {
-          "lastTimePlayed": "2026-12-19T07:58:35.6587669Z",
-          "visible": true,
-          "canHide": true
-        },
-        "titleRecord": null,
-        "detail": null,
-        "friendsWhoPlayed": null,
-        "alternateTitleIds": null,
-        "contentBoards": null,
-        "xboxLiveTier": "Full"
       }
     ]
   },

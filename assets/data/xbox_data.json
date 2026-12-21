@@ -3,6 +3,52 @@
     "xuid": "2533274897489393",
     "titles": [
       {
+        "titleId": "342226876",
+        "pfn": "ROBLOXCorporation.5ad2cfcf-5dbe-4535-9006-55fda781_55nm5eh3cm0pr",
+        "bingId": "c79323fd-00f8-462a-a97a-39a0eb61791e",
+        "serviceConfigId": "bab50100-e49a-4ce8-b16f-918d1465f7bc",
+        "windowsPhoneProductId": null,
+        "name": "Roblox - Xbox",
+        "type": "Game",
+        "devices": [
+          "XboxOne",
+          "XboxSeries"
+        ],
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.64577.68327322396008232.c94c16e6-da74-4496-8e30-c6564f83c85d.9a482da9-7019-4173-be8c-1818c83d8668",
+        "mediaItemType": "Application",
+        "modernTitleId": "342226876",
+        "isBundle": false,
+        "achievement": {
+          "currentAchievements": 6,
+          "totalAchievements": 0,
+          "currentGamerscore": 400,
+          "totalGamerscore": 1000,
+          "progressPercentage": 40,
+          "sourceVersion": 2,
+          "baseGameCount": 1,
+          "baseGameCompleted": 0,
+          "isMythic": false
+        },
+        "stats": {
+          "sourceVersion": 2
+        },
+        "gamePass": {
+          "isGamePass": false
+        },
+        "images": null,
+        "titleHistory": {
+          "lastTimePlayed": "2026-12-21T05:51:14.7109254Z",
+          "visible": true,
+          "canHide": true
+        },
+        "titleRecord": null,
+        "detail": null,
+        "friendsWhoPlayed": null,
+        "alternateTitleIds": null,
+        "contentBoards": null,
+        "xboxLiveTier": "Full"
+      },
+      {
         "titleId": "1877036175",
         "pfn": null,
         "bingId": null,
@@ -46,52 +92,6 @@
         "alternateTitleIds": null,
         "contentBoards": null,
         "xboxLiveTier": "None"
-      },
-      {
-        "titleId": "342226876",
-        "pfn": "ROBLOXCorporation.5ad2cfcf-5dbe-4535-9006-55fda781_55nm5eh3cm0pr",
-        "bingId": "c79323fd-00f8-462a-a97a-39a0eb61791e",
-        "serviceConfigId": "bab50100-e49a-4ce8-b16f-918d1465f7bc",
-        "windowsPhoneProductId": null,
-        "name": "Roblox - Xbox",
-        "type": "Game",
-        "devices": [
-          "XboxOne",
-          "XboxSeries"
-        ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.64577.68327322396008232.c94c16e6-da74-4496-8e30-c6564f83c85d.9a482da9-7019-4173-be8c-1818c83d8668",
-        "mediaItemType": "Application",
-        "modernTitleId": "342226876",
-        "isBundle": false,
-        "achievement": {
-          "currentAchievements": 6,
-          "totalAchievements": 0,
-          "currentGamerscore": 400,
-          "totalGamerscore": 1000,
-          "progressPercentage": 40,
-          "sourceVersion": 2,
-          "baseGameCount": 1,
-          "baseGameCompleted": 0,
-          "isMythic": false
-        },
-        "stats": {
-          "sourceVersion": 2
-        },
-        "gamePass": {
-          "isGamePass": false
-        },
-        "images": null,
-        "titleHistory": {
-          "lastTimePlayed": "2026-12-19T20:27:16.9028723Z",
-          "visible": true,
-          "canHide": true
-        },
-        "titleRecord": null,
-        "detail": null,
-        "friendsWhoPlayed": null,
-        "alternateTitleIds": null,
-        "contentBoards": null,
-        "xboxLiveTier": "Full"
       },
       {
         "titleId": "2119021593",

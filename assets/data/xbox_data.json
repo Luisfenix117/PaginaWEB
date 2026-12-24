@@ -3,6 +3,53 @@
     "xuid": "2533274897489393",
     "titles": [
       {
+        "titleId": "1975246356",
+        "pfn": "LarianStudiosGamesLtd.baldurssgate3_551z37b1dechw",
+        "bingId": null,
+        "serviceConfigId": "00000000-0000-0000-0000-000075bbde14",
+        "windowsPhoneProductId": null,
+        "name": "Baldur's Gate 3",
+        "type": "Game",
+        "devices": [
+          "PC",
+          "XboxSeries"
+        ],
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.46847.13550459053619040.9c555c73-a698-4992-b0f3-c5084cf18b5e.cd886fb5-b83c-4b73-ac01-66d2bbbbd638",
+        "mediaItemType": "Application",
+        "modernTitleId": "1975246356",
+        "isBundle": false,
+        "achievement": {
+          "currentAchievements": 25,
+          "totalAchievements": 0,
+          "currentGamerscore": 415,
+          "totalGamerscore": 1000,
+          "progressPercentage": 41,
+          "sourceVersion": 2,
+          "baseGameCount": 1,
+          "baseGameCompleted": 0,
+          "isMythic": false
+        },
+        "stats": {
+          "sourceVersion": 1
+        },
+        "gamePass": {
+          "isGamePass": false
+        },
+        "images": null,
+        "titleHistory": {
+          "lastTimePlayed": "2026-12-24T05:43:30.0442633Z",
+          "visible": true,
+          "canHide": true
+        },
+        "titleRecord": null,
+        "detail": null,
+        "friendsWhoPlayed": null,
+        "alternateTitleIds": null,
+        "contentBoards": null,
+        "xboxLiveTier": "Full",
+        "isStreamable": true
+      },
+      {
         "titleId": "1877036175",
         "pfn": null,
         "bingId": null,
@@ -92,52 +139,6 @@
         "alternateTitleIds": null,
         "contentBoards": null,
         "xboxLiveTier": "Full"
-      },
-      {
-        "titleId": "2018103228",
-        "pfn": "Team17DigitalLimited.ShipofFools_j5x4vj4y67jhc",
-        "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-00007849cfbc",
-        "windowsPhoneProductId": null,
-        "name": "Ship of Fools",
-        "type": "Game",
-        "devices": [
-          "XboxSeries"
-        ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.52047.14537302117415832.65fe6085-ee24-4cd6-9736-fd5ff8906a90.0d3ec5a0-61fd-411d-8f4e-0622afaafdb0",
-        "mediaItemType": "Application",
-        "modernTitleId": "2018103228",
-        "isBundle": false,
-        "achievement": {
-          "currentAchievements": 2,
-          "totalAchievements": 0,
-          "currentGamerscore": 40,
-          "totalGamerscore": 1720,
-          "progressPercentage": 2,
-          "sourceVersion": 2,
-          "baseGameCount": 1,
-          "baseGameCompleted": 0,
-          "isMythic": false
-        },
-        "stats": {
-          "sourceVersion": 1
-        },
-        "gamePass": {
-          "isGamePass": false
-        },
-        "images": null,
-        "titleHistory": {
-          "lastTimePlayed": "2026-12-22T20:59:56.090427Z",
-          "visible": true,
-          "canHide": true
-        },
-        "titleRecord": null,
-        "detail": null,
-        "friendsWhoPlayed": null,
-        "alternateTitleIds": null,
-        "contentBoards": null,
-        "xboxLiveTier": "Full",
-        "isStreamable": true
       }
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T20:34:33.694Z",
+  "last_updated": "2026-12-28T03:52:58.010Z",
   "metadata": {
     "engine": "System Sync 2026",
     "source": "Spotify Web API",
@@ -8,11 +8,11 @@
   "total": 50,
   "tracks": [
     {
-      "title": "Neon Night",
-      "artist": "Halo, Martin O'Donnell, Michael Salvatori",
-      "album": "Halo 3: ODST (Original Soundtrack)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273584436303db5a5bc45843f8d",
-      "spotify_url": "https://open.spotify.com/track/3yJjnvo8xLP0GtrT6ULaie"
+      "title": "Dread and the Fugitive Mind",
+      "artist": "Megadeth",
+      "album": "The World Needs a Hero",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739ce39d341464f1b624716601",
+      "spotify_url": "https://open.spotify.com/track/5ThljNlaUX5zNgNWBmanmG"
     },
     {
       "title": "Almost Honest - Remastered 2004 / Remixed",
@@ -22,60 +22,11 @@
       "spotify_url": "https://open.spotify.com/track/2uw3kbepHeeeLTykdUeOtI"
     },
     {
-      "title": "Hypernova (VS Picayune Phase 1)",
-      "artist": "milkypossum",
-      "album": "Picayune Dreams, Vol. 2 (Official Video Game Soundtrack)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273021a9bed6041944d982a1f42",
-      "spotify_url": "https://open.spotify.com/track/0P454oB1X79NALdmZwRS0M"
-    },
-    {
-      "title": "Nobody's Listening",
-      "artist": "Linkin Park",
-      "album": "Meteora (Deluxe Edition)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273afe26a9f71c774e87f9f6a38",
-      "spotify_url": "https://open.spotify.com/track/5eEAfvPiVZBNn1avbnWm47"
-    },
-    {
-      "title": "Trust - Remastered 2004 / Remixed",
+      "title": "Burning Bridges",
       "artist": "Megadeth",
-      "album": "Cryptic Writings (Expanded Edition - Remastered)",
-      "image": "https://i.scdn.co/image/ab67616d0000b27376eff96fd2e3f9df3e71b276",
-      "spotify_url": "https://open.spotify.com/track/5emb8RDOZtpXlw6D0eEQbz"
-    },
-    {
-      "title": "Mastermind - Remastered 2004 / Remixed",
-      "artist": "Megadeth",
-      "album": "Cryptic Writings (Expanded Edition - Remastered)",
-      "image": "https://i.scdn.co/image/ab67616d0000b27376eff96fd2e3f9df3e71b276",
-      "spotify_url": "https://open.spotify.com/track/1w4x51wQ4sPrvET6ahUkhq"
-    },
-    {
-      "title": "Dance of Pearls",
-      "artist": "Castlevania Sound Team",
-      "album": "Akumajo Dracula X Gekka no Nocturne Original Game Soundtrack SELECTION",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b8e8c5c898a364c4d193153f",
-      "spotify_url": "https://open.spotify.com/track/1MWTWGlrzMEsOgXFZ6OSsB"
-    },
-    {
-      "title": "Use The Man - Remastered 2004 / Remixed",
-      "artist": "Megadeth",
-      "album": "Cryptic Writings (Expanded Edition - Remastered)",
-      "image": "https://i.scdn.co/image/ab67616d0000b27376eff96fd2e3f9df3e71b276",
-      "spotify_url": "https://open.spotify.com/track/5VANqRRzSEkEuAi4oO9yag"
-    },
-    {
-      "title": "Peril",
-      "artist": "Martin O'Donnell, Michael Salvatori, Halo",
-      "album": "Halo 2, Vol. 1 (Original Soundtrack)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2733d85808897b5cd1ef0b31a1e",
-      "spotify_url": "https://open.spotify.com/track/1xemsxRCrSy9F30oXxq3zV"
-    },
-    {
-      "title": "Cómo Pude Enamorarme De Ti",
-      "artist": "Patrulla 81",
-      "album": "Como Pude Enamorarme De Ti",
-      "image": "https://i.scdn.co/image/ab67616d0000b27381242e7e107c1bab7877ae62",
-      "spotify_url": "https://open.spotify.com/track/0A4lH5fAqNuLCSOYA3Bp7V"
+      "album": "The World Needs a Hero",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739ce39d341464f1b624716601",
+      "spotify_url": "https://open.spotify.com/track/1W0PpoS9C6f6DvyO7xse1g"
     },
     {
       "title": "Another Medium",
@@ -85,18 +36,102 @@
       "spotify_url": "https://open.spotify.com/track/2xdLLjBql6EiB9MzPLI81l"
     },
     {
-      "title": "Session",
+      "title": "Disconnect",
+      "artist": "Megadeth",
+      "album": "The World Needs a Hero",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739ce39d341464f1b624716601",
+      "spotify_url": "https://open.spotify.com/track/79qDdddazGXi11iwUex4gS"
+    },
+    {
+      "title": "Hypernova (VS Picayune Phase 1)",
+      "artist": "milkypossum",
+      "album": "Picayune Dreams, Vol. 2 (Official Video Game Soundtrack)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273021a9bed6041944d982a1f42",
+      "spotify_url": "https://open.spotify.com/track/0P454oB1X79NALdmZwRS0M"
+    },
+    {
+      "title": "Neon Night",
+      "artist": "Halo, Martin O'Donnell, Michael Salvatori",
+      "album": "Halo 3: ODST (Original Soundtrack)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273584436303db5a5bc45843f8d",
+      "spotify_url": "https://open.spotify.com/track/3yJjnvo8xLP0GtrT6ULaie"
+    },
+    {
+      "title": "Trust - Remastered 2004 / Remixed",
+      "artist": "Megadeth",
+      "album": "Cryptic Writings (Expanded Edition - Remastered)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27376eff96fd2e3f9df3e71b276",
+      "spotify_url": "https://open.spotify.com/track/5emb8RDOZtpXlw6D0eEQbz"
+    },
+    {
+      "title": "Promises",
+      "artist": "Megadeth",
+      "album": "The World Needs a Hero",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739ce39d341464f1b624716601",
+      "spotify_url": "https://open.spotify.com/track/196rNjJkKTjsk2NTEtJKLq"
+    },
+    {
+      "title": "The World Needs a Hero",
+      "artist": "Megadeth",
+      "album": "The World Needs a Hero",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739ce39d341464f1b624716601",
+      "spotify_url": "https://open.spotify.com/track/1QyoSM2Y9PzjkvQ2ULHoiz"
+    },
+    {
+      "title": "Mastermind - Remastered 2004 / Remixed",
+      "artist": "Megadeth",
+      "album": "Cryptic Writings (Expanded Edition - Remastered)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27376eff96fd2e3f9df3e71b276",
+      "spotify_url": "https://open.spotify.com/track/1w4x51wQ4sPrvET6ahUkhq"
+    },
+    {
+      "title": "Use The Man - Remastered 2004 / Remixed",
+      "artist": "Megadeth",
+      "album": "Cryptic Writings (Expanded Edition - Remastered)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27376eff96fd2e3f9df3e71b276",
+      "spotify_url": "https://open.spotify.com/track/5VANqRRzSEkEuAi4oO9yag"
+    },
+    {
+      "title": "Dance of Pearls",
+      "artist": "Castlevania Sound Team",
+      "album": "Akumajo Dracula X Gekka no Nocturne Original Game Soundtrack SELECTION",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b8e8c5c898a364c4d193153f",
+      "spotify_url": "https://open.spotify.com/track/1MWTWGlrzMEsOgXFZ6OSsB"
+    },
+    {
+      "title": "Glory Days",
+      "artist": "Yuzo Koshiro",
+      "album": "Wangan Midnight MAXIMUM TUNE 4 Original Sound Track 2020 ver,",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f5b56b3f82ea2a060ac3b113",
+      "spotify_url": "https://open.spotify.com/track/4ZHUZ38iy3DyAxMuMMzlKN"
+    },
+    {
+      "title": "Nobody's Listening",
       "artist": "Linkin Park",
       "album": "Meteora (Deluxe Edition)",
       "image": "https://i.scdn.co/image/ab67616d0000b273afe26a9f71c774e87f9f6a38",
-      "spotify_url": "https://open.spotify.com/track/4fLKYr22yKcJr9J7GPlxa2"
+      "spotify_url": "https://open.spotify.com/track/5eEAfvPiVZBNn1avbnWm47"
     },
     {
-      "title": "Te felicito",
-      "artist": "Mojado",
-      "album": "México y su música",
-      "image": "https://i.scdn.co/image/ab67616d0000b273deae47ef1c60185492178b22",
-      "spotify_url": "https://open.spotify.com/track/7GGeTOrfhQjZgFBU4ozcsm"
+      "title": "Losing My Senses",
+      "artist": "Megadeth",
+      "album": "The World Needs a Hero",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739ce39d341464f1b624716601",
+      "spotify_url": "https://open.spotify.com/track/1qpFGeIBp2enypp31d1hDh"
+    },
+    {
+      "title": "Silent Scorn",
+      "artist": "Megadeth",
+      "album": "The World Needs a Hero",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739ce39d341464f1b624716601",
+      "spotify_url": "https://open.spotify.com/track/2WCfUyI6Xzqojr6B3uoAtm"
+    },
+    {
+      "title": "Recipe for Hate... Warhorse",
+      "artist": "Megadeth",
+      "album": "The World Needs a Hero",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739ce39d341464f1b624716601",
+      "spotify_url": "https://open.spotify.com/track/2rCpTzi4WhncSCLlS6xf3O"
     },
     {
       "title": "Labyrinth IV - Petal Bridge [Dungeon: 16F-20F]",
@@ -104,6 +139,83 @@
       "album": "Etrian Odyssey II: Heroes of Lagaard",
       "image": "https://i.scdn.co/image/ab67616d0000b2736b53b81f29712ca9f9306585",
       "spotify_url": "https://open.spotify.com/track/2BTShGFmnNYqGRc7prxhFz"
+    },
+    {
+      "title": "Don't Stay",
+      "artist": "Linkin Park",
+      "album": "Meteora (Deluxe Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273afe26a9f71c774e87f9f6a38",
+      "spotify_url": "https://open.spotify.com/track/5F3e3wtCH6Oxld6txDN2dw"
+    },
+    {
+      "title": "I Want You",
+      "artist": "Savage Garden",
+      "album": "Savage Garden (Original Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273aa5ebc681f9b8a07fd8274e6",
+      "spotify_url": "https://open.spotify.com/track/13SKWUEst7c0WohbwPAJJT"
+    },
+    {
+      "title": "Peril",
+      "artist": "Martin O'Donnell, Michael Salvatori, Halo",
+      "album": "Halo 2, Vol. 1 (Original Soundtrack)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733d85808897b5cd1ef0b31a1e",
+      "spotify_url": "https://open.spotify.com/track/1xemsxRCrSy9F30oXxq3zV"
+    },
+    {
+      "title": "Session",
+      "artist": "Linkin Park",
+      "album": "Meteora (Deluxe Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273afe26a9f71c774e87f9f6a38",
+      "spotify_url": "https://open.spotify.com/track/4fLKYr22yKcJr9J7GPlxa2"
+    },
+    {
+      "title": "I'll Get Even - Remastered 2004 / Remixed",
+      "artist": "Megadeth",
+      "album": "Cryptic Writings (Expanded Edition - Remastered)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27376eff96fd2e3f9df3e71b276",
+      "spotify_url": "https://open.spotify.com/track/7CIUiILz5HLnRv8c9NfZnb"
+    },
+    {
+      "title": "Return to Hangar",
+      "artist": "Megadeth",
+      "album": "The World Needs a Hero",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739ce39d341464f1b624716601",
+      "spotify_url": "https://open.spotify.com/track/3ZKHEhU9lhOhCYWXtKykBl"
+    },
+    {
+      "title": "CORE",
+      "artist": "Toby Fox",
+      "album": "UNDERTALE Soundtrack",
+      "image": "https://i.scdn.co/image/ab67616d0000b27384eb923a79ba98269f0a7390",
+      "spotify_url": "https://open.spotify.com/track/3gu9qoAHhheRI60OEOpisk"
+    },
+    {
+      "title": "INVISIBLE",
+      "artist": "Duran Duran",
+      "album": "FUTURE PAST",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736a5be5601ccc727d0dbb9c1f",
+      "spotify_url": "https://open.spotify.com/track/51EpFns3CG9taCMQz6XDom"
+    },
+    {
+      "title": "Midnight In A Perfect World",
+      "artist": "DJ Shadow",
+      "album": "Endtroducing.....",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c02294cf9b5ec88cd939a8a6",
+      "spotify_url": "https://open.spotify.com/track/1a9maLxqpx3cxjY1lTj62B"
+    },
+    {
+      "title": "Love song wa utaenai",
+      "artist": "高橋玲子",
+      "album": "Love song wa utaenai",
+      "image": "https://i.scdn.co/image/ab67616d0000b273408d43e28da7e5bcc6f9874c",
+      "spotify_url": "https://open.spotify.com/track/20lDFx220Hygp0IzHRriBN"
+    },
+    {
+      "title": "When",
+      "artist": "Megadeth",
+      "album": "The World Needs a Hero",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739ce39d341464f1b624716601",
+      "spotify_url": "https://open.spotify.com/track/7fDypyYblUsKQezH678WSj"
     },
     {
       "title": "Lying from You",
@@ -120,11 +232,11 @@
       "spotify_url": "https://open.spotify.com/track/7AcI9I67EbxCg6P0cy3vxw"
     },
     {
-      "title": "Don't Stay",
+      "title": "Hit the Floor",
       "artist": "Linkin Park",
       "album": "Meteora (Deluxe Edition)",
       "image": "https://i.scdn.co/image/ab67616d0000b273afe26a9f71c774e87f9f6a38",
-      "spotify_url": "https://open.spotify.com/track/5F3e3wtCH6Oxld6txDN2dw"
+      "spotify_url": "https://open.spotify.com/track/0nUfEUMMfZ22SH5yIiKGoQ"
     },
     {
       "title": "Breaking the Habit",
@@ -134,25 +246,11 @@
       "spotify_url": "https://open.spotify.com/track/7drjN5kXD0Ue1ToN20e6ns"
     },
     {
-      "title": "Hit the Floor",
-      "artist": "Linkin Park",
-      "album": "Meteora (Deluxe Edition)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273afe26a9f71c774e87f9f6a38",
-      "spotify_url": "https://open.spotify.com/track/0nUfEUMMfZ22SH5yIiKGoQ"
-    },
-    {
-      "title": "I Want You",
-      "artist": "Savage Garden",
-      "album": "Savage Garden (Original Version)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273aa5ebc681f9b8a07fd8274e6",
-      "spotify_url": "https://open.spotify.com/track/13SKWUEst7c0WohbwPAJJT"
-    },
-    {
-      "title": "Skandal",
-      "artist": "Cool Kids Of Death",
-      "album": "2006",
-      "image": "https://i.scdn.co/image/ab67616d0000b2731c24ae0afc937dca8920f687",
-      "spotify_url": "https://open.spotify.com/track/1Ox2hzrDzEXsfuOqy48X5g"
+      "title": "The Disintegrators - Remastered 2004 / Remixed",
+      "artist": "Megadeth",
+      "album": "Cryptic Writings (Expanded Edition - Remastered)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27376eff96fd2e3f9df3e71b276",
+      "spotify_url": "https://open.spotify.com/track/3L9BonXjYpw92WL0N9sOQR"
     },
     {
       "title": "Faint",
@@ -169,18 +267,18 @@
       "spotify_url": "https://open.spotify.com/track/63nRX2QGmzxCDOfgA4VnJf"
     },
     {
-      "title": "Volcán",
-      "artist": "José José",
-      "album": "Volcan",
-      "image": "https://i.scdn.co/image/ab67616d0000b27362ee1b386392ab3067a06162",
-      "spotify_url": "https://open.spotify.com/track/1eDK4TD4cNzCgLOzAxKvus"
-    },
-    {
       "title": "From the Inside",
       "artist": "Linkin Park",
       "album": "Meteora (Deluxe Edition)",
       "image": "https://i.scdn.co/image/ab67616d0000b273afe26a9f71c774e87f9f6a38",
       "spotify_url": "https://open.spotify.com/track/2GJvBrDXVRI7rtZZRl1DdQ"
+    },
+    {
+      "title": "1000 Times Goodbye",
+      "artist": "Megadeth",
+      "album": "The World Needs a Hero",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739ce39d341464f1b624716601",
+      "spotify_url": "https://open.spotify.com/track/2MJcZ90knIjTjHd0nFn08r"
     },
     {
       "title": "Roundabout - 2024 Remaster",
@@ -190,11 +288,18 @@
       "spotify_url": "https://open.spotify.com/track/466C6kwoJHLUJ8VHG98hCY"
     },
     {
-      "title": "Heretic, Hero",
-      "artist": "Martin O'Donnell, Michael Salvatori, Halo",
-      "album": "Halo 2, Vol. 1 (Original Soundtrack)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2733d85808897b5cd1ef0b31a1e",
-      "spotify_url": "https://open.spotify.com/track/7skUIQ8V3UPlL1ROZGVmTu"
+      "title": "YUMEDONO",
+      "artist": "Kenji Omura",
+      "album": "KENJI SHOCK",
+      "image": "https://i.scdn.co/image/ab67616d0000b27341a8d02c1c26701b13e8675b",
+      "spotify_url": "https://open.spotify.com/track/066RUhTXZgwo87hLLfFYoS"
+    },
+    {
+      "title": "recently,",
+      "artist": "Liana Flores",
+      "album": "recently",
+      "image": "https://i.scdn.co/image/ab67616d0000b273effe26bfdf05230a512f68f2",
+      "spotify_url": "https://open.spotify.com/track/0N8U764DCHQBM2cOSA7CiT"
     },
     {
       "title": "A Walk In the Woods",
@@ -218,62 +323,6 @@
       "spotify_url": "https://open.spotify.com/track/2k47MKPoBLFbKwqP796ZAA"
     },
     {
-      "title": "Limosnero De Cariño",
-      "artist": "Los Rehenes",
-      "album": "Limosnero De Cariño (Clásicos Digitalizados)",
-      "image": "https://i.scdn.co/image/ab67616d0000b27314b21c4e1da2b687f520e703",
-      "spotify_url": "https://open.spotify.com/track/3byPF6yxPJC3OXmrZTnX4k"
-    },
-    {
-      "title": "INVISIBLE",
-      "artist": "Duran Duran",
-      "album": "FUTURE PAST",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736a5be5601ccc727d0dbb9c1f",
-      "spotify_url": "https://open.spotify.com/track/51EpFns3CG9taCMQz6XDom"
-    },
-    {
-      "title": "I Ran (So Far Away)",
-      "artist": "A Flock Of Seagulls",
-      "album": "A Flock of Seagulls",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732d6da1ee1b8d8fe70e1c43fe",
-      "spotify_url": "https://open.spotify.com/track/6vKVuBeExHlEh9cZ8Ppk8t"
-    },
-    {
-      "title": "Love song wa utaenai",
-      "artist": "高橋玲子",
-      "album": "Love song wa utaenai",
-      "image": "https://i.scdn.co/image/ab67616d0000b273408d43e28da7e5bcc6f9874c",
-      "spotify_url": "https://open.spotify.com/track/20lDFx220Hygp0IzHRriBN"
-    },
-    {
-      "title": "The Disintegrators - Remastered 2004 / Remixed",
-      "artist": "Megadeth",
-      "album": "Cryptic Writings (Expanded Edition - Remastered)",
-      "image": "https://i.scdn.co/image/ab67616d0000b27376eff96fd2e3f9df3e71b276",
-      "spotify_url": "https://open.spotify.com/track/3L9BonXjYpw92WL0N9sOQR"
-    },
-    {
-      "title": "Un Títere",
-      "artist": "Los Rehenes",
-      "album": "Ni El Primero Ni El Último",
-      "image": "https://i.scdn.co/image/ab67616d0000b273ab25997d97a42002d8e04822",
-      "spotify_url": "https://open.spotify.com/track/0R5ZnqI3f41qt7cqxX76D9"
-    },
-    {
-      "title": "Dream Ended This Way",
-      "artist": "antihoney",
-      "album": "DENDRITE",
-      "image": "https://i.scdn.co/image/ab67616d0000b2735ee13aa29fe595f1b8409c72",
-      "spotify_url": "https://open.spotify.com/track/0SJaQOc1fv13DXYuci35ND"
-    },
-    {
-      "title": "Overture",
-      "artist": "Halo, Martin O'Donnell, Michael Salvatori",
-      "album": "Halo: Reach (Original Soundtrack)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736026e2faf75794b222e8c0e2",
-      "spotify_url": "https://open.spotify.com/track/1rV0IfrKtdB4cTclFqsrc0"
-    },
-    {
       "title": "The Right to Go Insane",
       "artist": "Megadeth",
       "album": "Endgame",
@@ -281,81 +330,32 @@
       "spotify_url": "https://open.spotify.com/track/31W4nUR9aHzwVFUmcCHIzf"
     },
     {
-      "title": "Saccharine",
-      "artist": "Akuma Kira",
-      "album": "Lost in Vivo (Original Game Soundtrack) [Complete Edition]",
-      "image": "https://i.scdn.co/image/ab67616d0000b27365d080c4e9283ca05adc200c",
-      "spotify_url": "https://open.spotify.com/track/3BJ9pTUCOfp5FOu2GRw8fC"
-    },
-    {
-      "title": "State of Flux",
-      "artist": "Michael Hunter",
-      "album": "State of Flux",
-      "image": "https://i.scdn.co/image/ab67616d0000b273fceef8294c89e690402590ef",
-      "spotify_url": "https://open.spotify.com/track/40GoX7IYkMvtzzfdPDP410"
-    },
-    {
-      "title": "Enamorado De Un Fantasma",
-      "artist": "Liberación",
-      "album": "Enamorado De Un Fantasma",
-      "image": "https://i.scdn.co/image/ab67616d0000b2730249f4784a65c4ad89cfc101",
-      "spotify_url": "https://open.spotify.com/track/47zLjYjuaWunbmMrn6jLLj"
-    },
-    {
-      "title": "Numb",
-      "artist": "Linkin Park",
-      "album": "Meteora (Deluxe Edition)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273afe26a9f71c774e87f9f6a38",
-      "spotify_url": "https://open.spotify.com/track/4rF8NUKPApmyBW9BuMTNng"
-    },
-    {
-      "title": "Revenga",
-      "artist": "System Of A Down",
-      "album": "Mezmerize",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c65f8d04502eeddbdd61fa71",
-      "spotify_url": "https://open.spotify.com/track/577mOFb1LAvSANIUZ4mbQ7"
-    },
-    {
-      "title": "Ramito De Violetas",
-      "artist": "Mi Banda El Mexicano",
-      "album": "Su Majestad Mi Banda El Mexicano Con Ustedes...",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a2ea271d4313ea4c6f269479",
-      "spotify_url": "https://open.spotify.com/track/58gbs8nQ1b5okqg9jXON4x"
-    },
-    {
-      "title": "Que hay en tu mirada",
-      "artist": "Los Vicko's de Ramon Daniel",
-      "album": "15 Éxitos Originales de Los Vicko's",
-      "image": "https://i.scdn.co/image/ab67616d0000b2739f7b6045584a760b69ab1869",
-      "spotify_url": "https://open.spotify.com/track/6BDeDyzda2DltFWMNO3qbp"
-    },
-    {
-      "title": "Supe Perder",
-      "artist": "Los Caminantes",
-      "album": "Nuestras Canciones Romanticas Favoritas \"20 Exitazos\"",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b0383be647ab4a6edb068a07",
-      "spotify_url": "https://open.spotify.com/track/6NUoNxL3tWnICLhFQ5obEW"
-    },
-    {
-      "title": "マトリョシカ - ORIGINAL",
-      "artist": "hachi",
-      "album": "OFFICIAL ORANGE",
-      "image": "https://i.scdn.co/image/ab67616d0000b27334df4a6359487004c821faa0",
-      "spotify_url": "https://open.spotify.com/track/74A5fPLR86U9XWYostkXwS"
-    },
-    {
-      "title": "Vive Y Déjame Vivir",
-      "artist": "Cuisillos De Arturo Macias",
-      "album": "Vive y Déjame Vivir",
-      "image": "https://i.scdn.co/image/ab67616d0000b273fae59d0832a3dbc7ab48d889",
-      "spotify_url": "https://open.spotify.com/track/77WQrnphsSnSxyQElfqvbg"
-    },
-    {
-      "title": "I'll Get Even - Remastered 2004 / Remixed",
+      "title": "Sin - Remastered 2004 / Remixed",
       "artist": "Megadeth",
       "album": "Cryptic Writings (Expanded Edition - Remastered)",
       "image": "https://i.scdn.co/image/ab67616d0000b27376eff96fd2e3f9df3e71b276",
-      "spotify_url": "https://open.spotify.com/track/7CIUiILz5HLnRv8c9NfZnb"
+      "spotify_url": "https://open.spotify.com/track/3Y9JyNydPA5XBsN0fsclWI"
+    },
+    {
+      "title": "Radio/Video",
+      "artist": "System Of A Down",
+      "album": "Mezmerize",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c65f8d04502eeddbdd61fa71",
+      "spotify_url": "https://open.spotify.com/track/41pOIT2t1rvr2Trg1HQChZ"
+    },
+    {
+      "title": "Promise - Reprise",
+      "artist": "Akira Yamaoka",
+      "album": "SILENT HILL2 （Original Soundtrack）",
+      "image": "https://i.scdn.co/image/ab67616d0000b27332ec201c15de9070036cf5f2",
+      "spotify_url": "https://open.spotify.com/track/47Xw21zkKVfm8mQtftilLT"
+    },
+    {
+      "title": "Dark World",
+      "artist": "Nobuo Uematsu",
+      "album": "FINAL FANTASY VI Original Soundtrack",
+      "image": "https://i.scdn.co/image/ab67616d0000b273108a0a766eead40065e0723f",
+      "spotify_url": "https://open.spotify.com/track/4OdxnwNJODBrH9x4EhYZPd"
     }
   ]
 }

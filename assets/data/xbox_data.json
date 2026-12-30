@@ -3,96 +3,6 @@
     "xuid": "2533274897489393",
     "titles": [
       {
-        "titleId": "1998633904",
-        "pfn": null,
-        "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-00007720bbb0",
-        "windowsPhoneProductId": null,
-        "name": "100% Orange Juice",
-        "type": "Game",
-        "devices": [
-          "Win32"
-        ],
-        "displayImage": "https://images-eds-ssl.xboxlive.com/image?url=8Oaj9Ryq1G1_p3lLnXlsaZgGzAie6Mnu24_PawYuDYIoH77pJ.X5Z.MqQPibUVTcPnMMVV2S.gki47PXDl6PGC0oJTunx0We3klOWH8WhPl2u2lHgQQ6.qmmz4YFds8hc8LLF5GQAmeSVR7zYcw4Kg--",
-        "mediaItemType": "Application",
-        "modernTitleId": null,
-        "isBundle": false,
-        "achievement": {
-          "currentAchievements": 0,
-          "totalAchievements": 0,
-          "currentGamerscore": 0,
-          "totalGamerscore": 0,
-          "progressPercentage": 0,
-          "sourceVersion": 0,
-          "baseGameCount": 0,
-          "baseGameCompleted": 0,
-          "isMythic": false
-        },
-        "stats": {
-          "sourceVersion": 0
-        },
-        "gamePass": {
-          "isGamePass": false
-        },
-        "images": null,
-        "titleHistory": {
-          "lastTimePlayed": "2026-12-29T06:40:17.6324037Z",
-          "visible": true,
-          "canHide": true
-        },
-        "titleRecord": null,
-        "detail": null,
-        "friendsWhoPlayed": null,
-        "alternateTitleIds": null,
-        "contentBoards": null
-      },
-      {
-        "titleId": "1734582052",
-        "pfn": "GSCGameWorld.S.T.A.L.K.E.R.ShadowofChornobyl_6fr1t1rwfarwt",
-        "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-000067639f24",
-        "windowsPhoneProductId": null,
-        "name": "S.T.A.L.K.E.R.: Shadow of Chornobyl - Enhanced Edition",
-        "type": "Game",
-        "devices": [
-          "XboxOne",
-          "XboxSeries"
-        ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.48063.13540387630933831.3d16bbc1-ffcb-4c73-b1f0-1401c91ed3a3.81fbcca4-4b08-407c-8182-ff284dfcde6b",
-        "mediaItemType": "Application",
-        "modernTitleId": "1734582052",
-        "isBundle": false,
-        "achievement": {
-          "currentAchievements": 4,
-          "totalAchievements": 0,
-          "currentGamerscore": 75,
-          "totalGamerscore": 1000,
-          "progressPercentage": 7,
-          "sourceVersion": 2,
-          "baseGameCount": 1,
-          "baseGameCompleted": 0,
-          "isMythic": false
-        },
-        "stats": {
-          "sourceVersion": 3
-        },
-        "gamePass": {
-          "isGamePass": false
-        },
-        "images": null,
-        "titleHistory": {
-          "lastTimePlayed": "2026-12-28T19:53:45.3541732Z",
-          "visible": true,
-          "canHide": true
-        },
-        "titleRecord": null,
-        "detail": null,
-        "friendsWhoPlayed": null,
-        "alternateTitleIds": null,
-        "contentBoards": null,
-        "xboxLiveTier": "Full"
-      },
-      {
         "titleId": "1975246356",
         "pfn": "LarianStudiosGamesLtd.baldurssgate3_551z37b1dechw",
         "bingId": null,
@@ -109,11 +19,11 @@
         "modernTitleId": "1975246356",
         "isBundle": false,
         "achievement": {
-          "currentAchievements": 26,
+          "currentAchievements": 27,
           "totalAchievements": 0,
-          "currentGamerscore": 435,
+          "currentGamerscore": 455,
           "totalGamerscore": 1000,
-          "progressPercentage": 43,
+          "progressPercentage": 45,
           "sourceVersion": 2,
           "baseGameCount": 1,
           "baseGameCompleted": 0,
@@ -127,7 +37,100 @@
         },
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-28T02:09:13.7121612Z",
+          "lastTimePlayed": "2026-12-30T02:46:48.6024351Z",
+          "visible": true,
+          "canHide": true
+        },
+        "titleRecord": null,
+        "detail": null,
+        "friendsWhoPlayed": null,
+        "alternateTitleIds": null,
+        "contentBoards": null,
+        "xboxLiveTier": "Full",
+        "isStreamable": true
+      },
+      {
+        "titleId": "1617919722",
+        "pfn": "KonamiDigitalEntertainmen.SUPERBOMBERMANCOLLECTION_168atcksx2mfc",
+        "bingId": null,
+        "serviceConfigId": "00000000-0000-0000-0000-0000606f7eea",
+        "windowsPhoneProductId": null,
+        "name": "SUPER BOMBERMAN COLLECTION",
+        "type": "Game",
+        "devices": [
+          "XboxSeries"
+        ],
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.28559.14066879553368335.73f2b202-ab74-40ba-9429-51c3dabc60d9.0cb8b3f2-323e-4f8e-9397-9be13b72ff41",
+        "mediaItemType": "Application",
+        "modernTitleId": "1617919722",
+        "isBundle": false,
+        "achievement": {
+          "currentAchievements": 5,
+          "totalAchievements": 0,
+          "currentGamerscore": 85,
+          "totalGamerscore": 1000,
+          "progressPercentage": 8,
+          "sourceVersion": 2,
+          "baseGameCount": 1,
+          "baseGameCompleted": 0,
+          "isMythic": false
+        },
+        "stats": {
+          "sourceVersion": 1
+        },
+        "gamePass": {
+          "isGamePass": false
+        },
+        "images": null,
+        "titleHistory": {
+          "lastTimePlayed": "2026-12-30T02:44:34.3150384Z",
+          "visible": true,
+          "canHide": true
+        },
+        "titleRecord": null,
+        "detail": null,
+        "friendsWhoPlayed": null,
+        "alternateTitleIds": null,
+        "contentBoards": null,
+        "xboxLiveTier": "Full"
+      },
+      {
+        "titleId": "1960998926",
+        "pfn": "CRITICALREFLEX.BuckshotRoulette_20ymd9g5r2c54",
+        "bingId": null,
+        "serviceConfigId": "00000000-0000-0000-0000-000074e2780e",
+        "windowsPhoneProductId": null,
+        "name": "Buckshot Roulette",
+        "type": "Game",
+        "devices": [
+          "PC",
+          "XboxOne",
+          "XboxSeries"
+        ],
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.52055.14572562994901136.49cdcd3b-62a2-4cc7-977e-e23a6d5ae650.e65dfc51-0867-4bf1-9ffc-cf7b0618a177",
+        "mediaItemType": "Application",
+        "modernTitleId": "1960998926",
+        "isBundle": false,
+        "achievement": {
+          "currentAchievements": 5,
+          "totalAchievements": 0,
+          "currentGamerscore": 300,
+          "totalGamerscore": 1000,
+          "progressPercentage": 30,
+          "sourceVersion": 2,
+          "baseGameCount": 1,
+          "baseGameCompleted": 0,
+          "isMythic": false
+        },
+        "stats": {
+          "sourceVersion": 2
+        },
+        "gamePass": {
+          "isGamePass": true
+        },
+        "images": null,
+        "titleHistory": {
+          "lastTimePlayed": "2026-12-30T00:51:35.8593174Z",
           "visible": true,
           "canHide": true
         },

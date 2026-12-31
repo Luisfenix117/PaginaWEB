@@ -3,6 +3,53 @@
     "xuid": "2533274897489393",
     "titles": [
       {
+        "titleId": "2119021593",
+        "pfn": "UnknownWorldsEntertainmen.Subnautica2_bh1f6rvenfkm2",
+        "bingId": null,
+        "serviceConfigId": "00000000-0000-0000-0000-00007e4db419",
+        "windowsPhoneProductId": null,
+        "name": "Subnautica 2 (Game Preview)",
+        "type": "Game",
+        "devices": [
+          "PC",
+          "XboxSeries"
+        ],
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.24729.14278055120361213.05cde7c1-588b-4c61-b9b1-c8bb00f314a2.b4373075-30c3-46a4-8528-126d15cbc3bb",
+        "mediaItemType": "Application",
+        "modernTitleId": "2119021593",
+        "isBundle": false,
+        "achievement": {
+          "currentAchievements": 0,
+          "totalAchievements": 0,
+          "currentGamerscore": 0,
+          "totalGamerscore": 0,
+          "progressPercentage": 0,
+          "sourceVersion": 2,
+          "baseGameCount": 0,
+          "baseGameCompleted": 0,
+          "isMythic": false
+        },
+        "stats": {
+          "sourceVersion": 1
+        },
+        "gamePass": {
+          "isGamePass": true
+        },
+        "images": null,
+        "titleHistory": {
+          "lastTimePlayed": "2026-12-31T02:11:10.4391099Z",
+          "visible": true,
+          "canHide": true
+        },
+        "titleRecord": null,
+        "detail": null,
+        "friendsWhoPlayed": null,
+        "alternateTitleIds": null,
+        "contentBoards": null,
+        "xboxLiveTier": "Full",
+        "isStreamable": true
+      },
+      {
         "titleId": "1975246356",
         "pfn": "LarianStudiosGamesLtd.baldurssgate3_551z37b1dechw",
         "bingId": null,
@@ -93,54 +140,6 @@
         "alternateTitleIds": null,
         "contentBoards": null,
         "xboxLiveTier": "Full"
-      },
-      {
-        "titleId": "1960998926",
-        "pfn": "CRITICALREFLEX.BuckshotRoulette_20ymd9g5r2c54",
-        "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-000074e2780e",
-        "windowsPhoneProductId": null,
-        "name": "Buckshot Roulette",
-        "type": "Game",
-        "devices": [
-          "PC",
-          "XboxOne",
-          "XboxSeries"
-        ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.52055.14572562994901136.49cdcd3b-62a2-4cc7-977e-e23a6d5ae650.e65dfc51-0867-4bf1-9ffc-cf7b0618a177",
-        "mediaItemType": "Application",
-        "modernTitleId": "1960998926",
-        "isBundle": false,
-        "achievement": {
-          "currentAchievements": 5,
-          "totalAchievements": 0,
-          "currentGamerscore": 300,
-          "totalGamerscore": 1000,
-          "progressPercentage": 30,
-          "sourceVersion": 2,
-          "baseGameCount": 1,
-          "baseGameCompleted": 0,
-          "isMythic": false
-        },
-        "stats": {
-          "sourceVersion": 2
-        },
-        "gamePass": {
-          "isGamePass": true
-        },
-        "images": null,
-        "titleHistory": {
-          "lastTimePlayed": "2026-12-30T00:51:35.8593174Z",
-          "visible": true,
-          "canHide": true
-        },
-        "titleRecord": null,
-        "detail": null,
-        "friendsWhoPlayed": null,
-        "alternateTitleIds": null,
-        "contentBoards": null,
-        "xboxLiveTier": "Full",
-        "isStreamable": true
       }
     ]
   },

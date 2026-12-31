@@ -3,20 +3,114 @@
     "xuid": "2533274897489393",
     "titles": [
       {
-        "titleId": "2119021593",
-        "pfn": "UnknownWorldsEntertainmen.Subnautica2_bh1f6rvenfkm2",
+        "titleId": "1634088961",
+        "pfn": "15140GreenManGaming.NoMoreRoomInHell2_82x1bmjckbb2j",
         "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-00007e4db419",
+        "serviceConfigId": "00000000-0000-0000-0000-000061663801",
         "windowsPhoneProductId": null,
-        "name": "Subnautica 2 (Game Preview)",
+        "name": "No More Room in Hell 2",
         "type": "Game",
         "devices": [
           "PC",
           "XboxSeries"
         ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.24729.14278055120361213.05cde7c1-588b-4c61-b9b1-c8bb00f314a2.b4373075-30c3-46a4-8528-126d15cbc3bb",
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.33783.14213687083064799.8ae5df44-07c8-4118-88c1-1ddb736d5d1c.f4c2d831-9773-46de-bd95-ef1d691b9050",
         "mediaItemType": "Application",
-        "modernTitleId": "2119021593",
+        "modernTitleId": "1634088961",
+        "isBundle": false,
+        "achievement": {
+          "currentAchievements": 32,
+          "totalAchievements": 0,
+          "currentGamerscore": 820,
+          "totalGamerscore": 1000,
+          "progressPercentage": 82,
+          "sourceVersion": 2,
+          "baseGameCount": 1,
+          "baseGameCompleted": 0,
+          "isMythic": false
+        },
+        "stats": {
+          "sourceVersion": 3
+        },
+        "gamePass": {
+          "isGamePass": false
+        },
+        "images": null,
+        "titleHistory": {
+          "lastTimePlayed": "2026-12-31T19:12:21.9826176Z",
+          "visible": true,
+          "canHide": true
+        },
+        "titleRecord": null,
+        "detail": null,
+        "friendsWhoPlayed": null,
+        "alternateTitleIds": null,
+        "contentBoards": null,
+        "xboxLiveTier": "Full",
+        "isStreamable": true
+      },
+      {
+        "titleId": "1960998926",
+        "pfn": "CRITICALREFLEX.BuckshotRoulette_20ymd9g5r2c54",
+        "bingId": null,
+        "serviceConfigId": "00000000-0000-0000-0000-000074e2780e",
+        "windowsPhoneProductId": null,
+        "name": "Buckshot Roulette",
+        "type": "Game",
+        "devices": [
+          "PC",
+          "XboxOne",
+          "XboxSeries"
+        ],
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.52055.14572562994901136.49cdcd3b-62a2-4cc7-977e-e23a6d5ae650.e65dfc51-0867-4bf1-9ffc-cf7b0618a177",
+        "mediaItemType": "Application",
+        "modernTitleId": "1960998926",
+        "isBundle": false,
+        "achievement": {
+          "currentAchievements": 5,
+          "totalAchievements": 0,
+          "currentGamerscore": 300,
+          "totalGamerscore": 1000,
+          "progressPercentage": 30,
+          "sourceVersion": 2,
+          "baseGameCount": 1,
+          "baseGameCompleted": 0,
+          "isMythic": false
+        },
+        "stats": {
+          "sourceVersion": 2
+        },
+        "gamePass": {
+          "isGamePass": true
+        },
+        "images": null,
+        "titleHistory": {
+          "lastTimePlayed": "2026-12-31T19:12:08.1941274Z",
+          "visible": true,
+          "canHide": true
+        },
+        "titleRecord": null,
+        "detail": null,
+        "friendsWhoPlayed": null,
+        "alternateTitleIds": null,
+        "contentBoards": null,
+        "xboxLiveTier": "Full",
+        "isStreamable": true
+      },
+      {
+        "titleId": "1775314772",
+        "pfn": null,
+        "bingId": null,
+        "serviceConfigId": "00000000-0000-0000-0000-000069d12754",
+        "windowsPhoneProductId": null,
+        "name": "Goddess of Victory: Nikke",
+        "type": "Game",
+        "devices": [
+          "Win32"
+        ],
+        "displayImage": "",
+        "mediaItemType": "Application",
+        "modernTitleId": null,
         "isBundle": false,
         "achievement": {
           "currentAchievements": 0,
@@ -24,67 +118,20 @@
           "currentGamerscore": 0,
           "totalGamerscore": 0,
           "progressPercentage": 0,
-          "sourceVersion": 2,
+          "sourceVersion": 0,
           "baseGameCount": 0,
           "baseGameCompleted": 0,
           "isMythic": false
         },
         "stats": {
-          "sourceVersion": 1
-        },
-        "gamePass": {
-          "isGamePass": true
-        },
-        "images": null,
-        "titleHistory": {
-          "lastTimePlayed": "2026-12-31T02:11:10.4391099Z",
-          "visible": true,
-          "canHide": true
-        },
-        "titleRecord": null,
-        "detail": null,
-        "friendsWhoPlayed": null,
-        "alternateTitleIds": null,
-        "contentBoards": null,
-        "xboxLiveTier": "Full",
-        "isStreamable": true
-      },
-      {
-        "titleId": "1975246356",
-        "pfn": "LarianStudiosGamesLtd.baldurssgate3_551z37b1dechw",
-        "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-000075bbde14",
-        "windowsPhoneProductId": null,
-        "name": "Baldur's Gate 3",
-        "type": "Game",
-        "devices": [
-          "PC",
-          "XboxSeries"
-        ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.46847.13550459053619040.9c555c73-a698-4992-b0f3-c5084cf18b5e.cd886fb5-b83c-4b73-ac01-66d2bbbbd638",
-        "mediaItemType": "Application",
-        "modernTitleId": "1975246356",
-        "isBundle": false,
-        "achievement": {
-          "currentAchievements": 27,
-          "totalAchievements": 0,
-          "currentGamerscore": 455,
-          "totalGamerscore": 1000,
-          "progressPercentage": 45,
-          "sourceVersion": 2,
-          "baseGameCount": 1,
-          "baseGameCompleted": 0,
-          "isMythic": false
-        },
-        "stats": {
-          "sourceVersion": 1
+          "sourceVersion": 0
         },
         "gamePass": {
           "isGamePass": false
         },
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-30T02:46:48.6024351Z",
+          "lastTimePlayed": "2026-12-31T17:20:41.6313973Z",
           "visible": true,
           "canHide": true
         },
@@ -92,54 +139,7 @@
         "detail": null,
         "friendsWhoPlayed": null,
         "alternateTitleIds": null,
-        "contentBoards": null,
-        "xboxLiveTier": "Full",
-        "isStreamable": true
-      },
-      {
-        "titleId": "1617919722",
-        "pfn": "KonamiDigitalEntertainmen.SUPERBOMBERMANCOLLECTION_168atcksx2mfc",
-        "bingId": null,
-        "serviceConfigId": "00000000-0000-0000-0000-0000606f7eea",
-        "windowsPhoneProductId": null,
-        "name": "SUPER BOMBERMAN COLLECTION",
-        "type": "Game",
-        "devices": [
-          "XboxSeries"
-        ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.28559.14066879553368335.73f2b202-ab74-40ba-9429-51c3dabc60d9.0cb8b3f2-323e-4f8e-9397-9be13b72ff41",
-        "mediaItemType": "Application",
-        "modernTitleId": "1617919722",
-        "isBundle": false,
-        "achievement": {
-          "currentAchievements": 5,
-          "totalAchievements": 0,
-          "currentGamerscore": 85,
-          "totalGamerscore": 1000,
-          "progressPercentage": 8,
-          "sourceVersion": 2,
-          "baseGameCount": 1,
-          "baseGameCompleted": 0,
-          "isMythic": false
-        },
-        "stats": {
-          "sourceVersion": 1
-        },
-        "gamePass": {
-          "isGamePass": false
-        },
-        "images": null,
-        "titleHistory": {
-          "lastTimePlayed": "2026-12-30T02:44:34.3150384Z",
-          "visible": true,
-          "canHide": true
-        },
-        "titleRecord": null,
-        "detail": null,
-        "friendsWhoPlayed": null,
-        "alternateTitleIds": null,
-        "contentBoards": null,
-        "xboxLiveTier": "Full"
+        "contentBoards": null
       }
     ]
   },

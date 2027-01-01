@@ -19,15 +19,15 @@
         "modernTitleId": "1634088961",
         "isBundle": false,
         "achievement": {
-          "currentAchievements": 32,
+          "currentAchievements": 35,
           "totalAchievements": 0,
-          "currentGamerscore": 820,
+          "currentGamerscore": 1000,
           "totalGamerscore": 1000,
-          "progressPercentage": 82,
+          "progressPercentage": 100,
           "sourceVersion": 2,
           "baseGameCount": 1,
-          "baseGameCompleted": 0,
-          "isMythic": false
+          "baseGameCompleted": 1,
+          "isMythic": true
         },
         "stats": {
           "sourceVersion": 3
@@ -37,7 +37,7 @@
         },
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-31T19:12:21.9826176Z",
+          "lastTimePlayed": "2026-12-31T19:14:21.3714086Z",
           "visible": true,
           "canHide": true
         },
